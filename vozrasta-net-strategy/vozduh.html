@@ -45,7 +45,14 @@
 .channel-destination:focus-visible{outline:2px solid #315a46;outline-offset:3px}
 
 </style>
-</head>
+<style id="back-to-top-style">
+.back-to-top{position:fixed;right:24px;bottom:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:90;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 18px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:#126f73;color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:1.2;box-shadow:0 4px 18px rgba(13,62,64,.22);cursor:pointer;transition:background .15s,box-shadow .15s}
+.back-to-top:hover{background:#0d5559;box-shadow:0 6px 22px rgba(13,62,64,.3)}
+.back-to-top:focus-visible{outline:3px solid #126f73;outline-offset:4px}
+.back-to-top svg{display:block;width:18px;height:18px;flex-shrink:0}
+@media(max-width:600px){.back-to-top{right:16px;bottom:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));min-height:44px;padding:11px 15px}}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}html{scroll-behavior:auto!important}}
+</style></head>
 <body>
 <header><nav aria-label="Разделы стратегии"><a class="brand" href="index.html#top" target="_blank" rel="noopener noreferrer">ВОЗРАСТА НЕТ / СТРАТЕГИЯ</a><a href="index.html#offers" target="_blank" rel="noopener noreferrer">Три оффера</a><a href="index.html#content" target="_blank" rel="noopener noreferrer">Контент</a><a href="index.html#visual" target="_blank" rel="noopener noreferrer">Визуальная концепция на примере ВК</a><a href="index.html#competitors" target="_blank" rel="noopener noreferrer">Конкуренты</a><a href="index.html#plan" target="_blank" rel="noopener noreferrer">Медиаплан</a><a href="#psychology-setup">Кабинет психолога ↓</a></nav></header>
 <main>
@@ -159,5 +166,6 @@
   </div></section>
 </main>
 <footer><div class="wrap">Рабочие материалы · открытые источники проверены 12 декабря 2026 года · условия могут измениться</div></footer>
-</body>
+<button type="button" class="back-to-top" id="back-to-top" aria-label="Вернуться к началу страницы" title="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7M12 5v14"/></svg><span>Наверх</span></button>
+<script id="back-to-top-script">document.getElementById('back-to-top').addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});</script></body>
 </html>
