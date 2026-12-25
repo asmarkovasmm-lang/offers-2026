@@ -526,6 +526,12 @@ html{scroll-behavior:smooth}body{margin:0;color:#031112;background:#F8FCFD;font:
 #vna .vncomplex-result{padding:20px 24px;border-left:3px solid #1D9BA5;background:rgba(29,155,165,.08);margin-top:24px!important;border-radius:0 6px 6px 0}
 #vna .vncomplex-prices{margin:24px 0;max-width:850px}
 #vna .vncomplex-prices>div{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid var(--rule)}
+#vna .vnrf-market-scroll{overflow-x:auto;margin:14px 0}
+#vna .vnrf-market-scroll:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+#vna .vnrf-market-table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px;line-height:1.45}
+#vna .vnrf-market-table th,#vna .vnrf-market-table td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+#vna .vnrf-market-table tbody th{font-weight:500}
+#vna .vnrf-market-table small{display:block;font-size:12px}
 #vna .vncomplex-prices dt{font-weight:500;margin:0}#vna .vncomplex-prices dd{margin:0;white-space:nowrap;font-weight:700;color:var(--deep)}
 @media(max-width:480px){#vna .vncomplex-prices>div{flex-direction:column;gap:5px}#vna .vncomplex-result{padding:16px}#vna .vncomplex-nav a{font-size:13px}}
 </style><style id="vn-atlas-styles">.vnatlas .vn-atlas-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 22px;margin-bottom:16px}.vnatlas .vn-atlas-heading h4{margin:0}.vnatlas .vn-atlas-heading a{color:#16696e;text-decoration:underline;text-underline-offset:.2em;font-weight:650}.vnatlas .vn-atlas-link,.vnatlas picture,.vnatlas .vn-atlas-link img{display:block;width:100%;max-width:100%;height:auto}.vnatlas .vn-atlas-link{overflow:hidden;border:1px solid #c5d3c9;border-radius:12px}.vnatlas .vn-atlas-link:focus-visible{outline:3px solid #1d858d;outline-offset:3px}@media(max-width:700px){.vnatlas img{aspect-ratio:480/1458}.vnhead .vnbox nav{min-width:0;max-width:100%}}</style><style>
@@ -685,19 +691,38 @@ html{scroll-behavior:smooth}body{margin:0;color:#031112;background:#F8FCFD;font:
 <span id="vn-complex-bbl"></span><p class="vnlabel">03 · Микроигольчатый RF-лифтинг</p><h5 id="vn-rf-title">Доза красоты</h5>
 <p>«Доза красоты» — микроигольчатый RF-лифтинг Vivace для тех, кому хочется более гладкой и упругой кожи. Помимо лица, с врачом можно обсудить шею, декольте и кисти.</p>
 <p>Тонкие микроиглы доставляют радиочастотную энергию в кожу. Врач подбирает параметры с учетом зоны и состояния кожи, объясняет, как пройдет восстановление и когда оценивать результат.</p>
-<p>В комплексе больше зон за один прием. При переходе от двух зон к трем ориентир увеличивается на 10 000 ₽, от трех к четырем — на 5 000 ₽.</p>
-<p><strong>Рабочие цены для согласования.</strong> Состав пакетов, возможность включить кисти и цены утверждаем перед запуском.</p>
+<p>В комплексе можно выбрать две, три или четыре зоны за один прием.</p>
+<p><strong>Пример цен для обсуждения.</strong> Для расчета взяли суммы из предложения по фотоомоложению. Окончательные цены на RF определим с учетом себестоимости процедур, целевой рентабельности клиники и цен пермских конкурентов.</p>
 <dl class="vncomplex-prices"><div><dt>Лицо + шея</dt><dd>24 900 ₽</dd></div><div><dt>Лицо + шея + декольте</dt><dd>34 900 ₽</dd></div><div><dt>Лицо + шея + декольте + кисти</dt><dd>39 900 ₽</dd></div></dl>
 <p class="vncomplex-result"><strong>Лицо, шея и декольте в одном плане ухода. Чтобы об открытом вырезе вспоминать, когда выбираешь платье.</strong></p>
-<details class="vnod-editor"><summary>Цены RF в других клиниках</summary>
+<section class="vnod-editor" id="vn-rf-market" aria-labelledby="vn-rf-market-title">
+<h5 id="vn-rf-market-title">Цены на микроигольчатый RF в Перми</h5>
+<p>Стоимость одного сеанса по открытым прайсам клиник. Состав зон зависит от аппарата и клиники.</p>
+<div class="vnrf-market-scroll" role="region" aria-labelledby="vn-rf-market-title" tabindex="0">
+<table class="vnrf-market-table" aria-labelledby="vn-rf-market-title">
+<thead><tr><th scope="col">Клиника и аппарат</th><th scope="col">Лицо</th><th scope="col">Лицо + шея</th><th scope="col">Лицо + шея + декольте</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://vmolodost.ru/apparatnaya-kosmetologiya/rf-lifting">Молодость</a><small>Morpheus 8</small></th><td>45&nbsp;900&nbsp;₽<small>с зоной глаз</small></td><td>52&nbsp;900&nbsp;₽</td><td>56&nbsp;900&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://b-med59.ru/services/apparat-kosmetologiya/mikroigolchatyy-rf-lifting/">БьютиМед</a><small>Morpheus 8</small></th><td>45&nbsp;000&nbsp;₽<small>с зоной глаз</small></td><td>53&nbsp;000&nbsp;₽</td><td>60&nbsp;500&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://b-med59.ru/services/apparat-kosmetologiya/mikroigolchatyj-rf-lifting-sylfirmx/">БьютиМед</a><small>Sylfirm X</small></th><td>35&nbsp;000&nbsp;₽<small>с зоной глаз</small></td><td>40&nbsp;000&nbsp;₽</td><td>45&nbsp;000&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://clinicnova.ru/rf-lifting">NOVA</a><small>Infini</small></th><td>29&nbsp;000&nbsp;₽</td><td>45&nbsp;000&nbsp;₽</td><td>55&nbsp;000&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://clinicnova.ru/rf-lifting">NOVA</a><small>Morpheus 8</small></th><td>44&nbsp;500&nbsp;₽<small>с подбородочной зоной</small></td><td>64&nbsp;500&nbsp;₽</td><td>74&nbsp;500&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://mosina-clinic.ru/price/">Mosina Clinic</a><small>Morpheus 8</small></th><td>45&nbsp;000&nbsp;₽</td><td>60&nbsp;000&nbsp;₽</td><td>75&nbsp;000&nbsp;₽</td></tr>
+<tr><th scope="row"><a href="https://vozduh-med.ru/machine-cosmetology2/">Воздух</a><small>Exion BTL</small></th><td>—</td><td>54&nbsp;000&nbsp;₽</td><td>—</td></tr>
+<tr><th scope="row"><a href="https://klinikamedline.ru/price">Медлайн</a><small>Scarlet S</small></th><td>23&nbsp;000&nbsp;₽</td><td>25&nbsp;000&nbsp;₽</td><td>28&nbsp;000&nbsp;₽</td></tr>
+</tbody>
+</table>
+</div>
+<p>У «Медлайна» четыре зоны с кистями стоят 30&nbsp;000&nbsp;₽. Наш пример цены за лицо и шею близок к их прайсу, а варианты на три и четыре зоны выше на 6&nbsp;900 и 9&nbsp;900&nbsp;₽ соответственно.</p>
+<p>У пермской «ЛИНЛАЙН» тоже указан Vivace. Цену именно для Перми по открытым данным подтвердить не удалось. <a href="https://perm.linline-clinic.ru/uslugi/rf-lifting-lica/">Страница процедуры</a>.</p>
+<details><summary>Другие примеры цен</summary>
 <ul>
 <li>«Возраста нет», Красноярск: декабрьская акция Vivace — лицо полностью за 24 900 ₽. <a href="https://vozrastanet24.ru/services/apparatnaya-kosmetologiya/mikroigolchatyy-rf-na-apparate-vivace/">Описание процедуры</a> · <a href="https://telemoon.app/ru/channel/live_krass/ads">Архив рекламы</a>.</li>
 <li>«Возраста нет», Екатеринбург: RF есть в перечне услуг. Цена именно микроигольчатого RF и действующая акция публично не подтверждены. <a href="https://yandex.com/maps/org/vozrasta_net/189411409559/">Карточка филиала</a>.</li>
-<li>NOVA, Пермь: Infini — лицо 29 000 ₽, лицо и шея 45 000 ₽, лицо, шея и декольте 55 000 ₽. На Morpheus 8 последние два пакета стоят 64 500 и 74 500 ₽. <a href="https://clinicnova.ru/rf-lifting">Прайс</a>.</li>
-<li>MOLODOST, Пермь: Morpheus 8 — лицо и шея 52 900 ₽, лицо, шея и декольте 56 900 ₽. <a href="https://vmolodost.ru/apparatnaya-kosmetologiya/rf-lifting">Прайс</a>.</li>
 <li>«Мировая косметология», Пермь: лицо, глаза и шея 33 925 ₽. Кисти при обработке той же насадкой — доплата 6 325 ₽. <a href="https://mir-cosmo.ru/mikroigolchatiy-rf-lifting/">Прайс</a>.</li>
-<li>ЛИНЛАЙН, Пермь: на сайте указан тот же Vivace, стоимость по отдельным зонам нужно уточнить. <a href="https://perm.linline-clinic.ru/uslugi/rf-lifting-lica/">Описание процедуры</a>.</li>
-</ul><p>Первый пакет заметно ниже опубликованных цен на две зоны. До утверждения сравнить длительность приема, расходники и себестоимость, особенно для пакета с кистями.</p></details>
+</ul>
+</details>
+</section>
 </section>
 </div>
 <div class="vnod-editor"><h5>Для согласования внутри клиники</h5><p>Цены «Обновления One day» и «Королевы Монако» пока не указаны. Для One day обсуждаются цветные патчи для визуальной подачи. Состав и совместимость этапов за один визит утверждает врач. Формулировки результата «Королевы Монако», включая срок 6–9 месяцев, требуют медицинского согласования перед рекламной публикацией.</p></div>
